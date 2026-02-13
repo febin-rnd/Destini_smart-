@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Travel Suggestor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Smart Travel Suggestor</h1>
+        <p>Enter your details to find a destination:</p>
+        
+        <div class="input-group">
+            <label>Total Budget ($)</label>
+            <input type="number" id="totalBudget" placeholder="e.g. 1000">
+        </div>
+
+        <div class="input-group">
+            <label>Number of Days</label>
+            <input type="number" id="totalDays" placeholder="e.g. 7">
+        </div>
+
+        <button onclick="suggestTrip()">Find My Trip</button>
+
+        <div id="result-container" class="hidden">
+            <h3>We Recommend:</h3>
+
+            <div id="result-card">
+                <h2 id="destination-name"></h2>
+                <p id="destination-info"></p>
+                <p><strong>Estimated Daily Cost:</strong> $<span id="daily-cost"></span></p>
+            </div>
+
+            <h3>Top Attractions:</h3>
+            <ul id="sights-list"></ul>
+
+            <h3>Map:</h3>
+            <img id="map" style="width:100%; max-width:800px; border-radius:10px; margin-top:10px;" />
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+    <footer style="font-size: 10px; margin-top: 20px; color: #888;">
+        Powered by <a href="https://www.geoapify.com/" target="_blank">Geoapify</a> | © OpenStreetMap contributors
+    </footer>
+</body>
+</html>
